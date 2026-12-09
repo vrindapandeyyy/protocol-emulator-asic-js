@@ -9,12 +9,10 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+Placeholder: outputs ui_in + uio_in. Will become a programmable protocol emulator."
 
 ## How to test
-
-Explain how to use your project
+Set inputs, read outputs.
 
 ## External hardware
-
-List external hardware used in your project (e.g. PMOD, LED display, etc), if any
+None yet.
